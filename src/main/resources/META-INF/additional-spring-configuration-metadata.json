@@ -1,0 +1,10 @@
+{
+  "properties": [
+    {
+      "name": "app.agencia.cuota",
+      "type": "java.math.BigDecimal",
+      "description": "Importe en soles de la cuota de agencia por salida.",
+      "defaultValue": 10.00
+    }
+  ]
+}
