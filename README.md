@@ -31,17 +31,12 @@ Documentación técnica:
 - [Arquitectura](docs/arquitectura.md)
 - [Requisitos y trazabilidad](docs/alcance-trazabilidad.md)
 - [Librerías Java](docs/librerias-java.md)
-- [Pruebas y seguridad](docs/pruebas-seguridad.md)
-- [Despliegue local](docs/operacion.md)
-- [Plan de monitoreo](docs/monitoreo.md)
-- [Mantenimiento y respaldos](docs/mantenimiento.md)
-- [Estado de la entrega final](docs/entrega-final.md)
 
 ## Ejecución local
 
 **Requisitos:** Java 21, MySQL y Maven.
 
-1. Crear las bases de datos `stockflow_db` y `stockflow_test` en MySQL.
+1. Disponer de la base de datos `stockflow_db` en MySQL.
 2. Configurar las variables de entorno `DB_PASSWORD` y `APP_ADMIN_PASSWORD`.
 3. Ejecutar la aplicación:
 
@@ -53,16 +48,14 @@ Documentación técnica:
 
 ## Pruebas
 
-Ejecutar las pruebas automatizadas:
+Las pruebas unitarias y de integración de los módulos se conservan en `src/test`. Las integraciones utilizan una base independiente llamada `stockflow_test`, configurada con `create-drop`; esa base debe prepararse antes de ejecutar la suite. No utilizar la base principal con ese perfil.
+
+Con la base de pruebas preparada:
 
 ```powershell
 .\mvnw.cmd test
 ```
 
-Última ejecución documentada: 26 de noviembre de 2026.
-
-**Resultado:** 126 pruebas aprobadas, sin fallos, errores ni omisiones. Además, 20 comprobaciones del despliegue, vistas y mantenimiento. Consultar el [reporte y sus límites](docs/pruebas-seguridad.md); el número de pruebas no representa cobertura total ni aceptación de usuarios.
-
 ## Informe académico
 
-[Informe del avance 3](docs/entregables/StockFlow_Informe_Avance_3.docx). Es un antecedente académico; los cambios de operación posteriores se documentan en los enlaces anteriores.
+[Informe del avance 3](docs/entregables/StockFlow_Informe_Avance_3.docx).

@@ -29,9 +29,8 @@ public class SalidaController {
 
     @InitBinder("salida")
     public void protegerDatosFinancieros(org.springframework.web.bind.WebDataBinder binder) {
-        // Solo el identificador del turno se recibe, nunca sus datos persistidos.
+        // La lista permitida excluye importes y estados de cobro; del turno solo se recibe su ID.
         binder.setAllowedFields("id", "turno.id", "rutaReal", "horaSalidaReal", "cantidadPasajeros", "estado", "observacion", "pagoAlSalir", "medioPago", "cargaConfirmada", "cargaIds");
-        binder.setDisallowedFields("cuotaAgencia", "estadoCuota", "montoRecaudado");
     }
 
     @GetMapping
