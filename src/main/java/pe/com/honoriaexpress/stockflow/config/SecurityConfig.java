@@ -76,7 +76,8 @@ public class SecurityConfig {
                         .hasAnyRole("ADMINISTRADOR", "OPERATIVO")
                         .requestMatchers("/salidas/nuevo", "/salidas/editar/**", "/turnos/nuevo", "/turnos/editar/**")
                         .hasAnyRole("ADMINISTRADOR", "OPERATIVO")
-
+                        .requestMatchers("/actuator", "/actuator/**")
+                        .hasRole("ADMINISTRADOR")
                         .anyRequest()
                         .authenticated()
                 )

@@ -28,9 +28,8 @@ El sistema aplica MVC, DAO y principios SOLID mediante la separación de control
 
 Documentación técnica:
 
-- [Arquitectura](docs/arquitectura.md)
-- [Requisitos y trazabilidad](docs/alcance-trazabilidad.md)
-- [Librerías Java](docs/librerias-java.md)
+- [Diseño técnico: alcance, arquitectura y librerías](docs/diseno-tecnico.md)
+- [Pruebas, despliegue, monitoreo y mantenimiento](docs/entrega-final.md)
 
 ## Ejecución local
 
@@ -59,3 +58,5 @@ Con la base de pruebas preparada:
 ## Informe académico
 
 [Informe del avance 3](docs/entregables/StockFlow_Informe_Avance_3.docx).
+
+[Evidencias de pruebas, despliegue, monitoreo y respaldos](docs/evidencias/StockFlow_Evidencias_Entrega_Final.docx).
