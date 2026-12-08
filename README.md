@@ -58,3 +58,5 @@ Con la base de pruebas preparada:
 ## Informe académico
 
 [Informe del avance 3](docs/entregables/StockFlow_Informe_Avance_3.docx).
+
+[Evidencias de pruebas, despliegue, monitoreo y respaldos](docs/evidencias/StockFlow_Evidencias_Entrega_Final.docx).

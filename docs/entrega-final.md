@@ -137,7 +137,7 @@ Las pruebas y verificaciones descritas no sustituyen las constancias de talleres
 
 ## 6. Evidencias de la entrega
 
-Los resultados originales están reunidos en [un archivo de evidencias](evidencias/pruebas-2026-12-07/resultados-pruebas.txt). Las capturas se identificaron durante la sesión con estos códigos; al consolidar este documento todavía no estaban incorporadas en esa carpeta:
+Los resultados originales están reunidos en [resultados-pruebas.txt](evidencias/pruebas-2026-12-07/resultados-pruebas.txt). Las 30 capturas, con sus títulos y explicaciones, están en [el documento de evidencias](evidencias/StockFlow_Evidencias_Entrega_Final.docx):
 
 | Códigos | Contenido |
 |---|---|
