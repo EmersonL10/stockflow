@@ -28,15 +28,14 @@ El sistema aplica MVC, DAO y principios SOLID mediante la separación de control
 
 Documentación técnica:
 
-- [Arquitectura](docs/arquitectura.md)
-- [Requisitos y trazabilidad](docs/alcance-trazabilidad.md)
-- [Librerías Java](docs/librerias-java.md)
+- [Diseño técnico: alcance, arquitectura y librerías](docs/diseno-tecnico.md)
+- [Pruebas, despliegue, monitoreo y mantenimiento](docs/entrega-final.md)
 
 ## Ejecución local
 
 **Requisitos:** Java 21, MySQL y Maven.
 
-1. Crear las bases de datos `stockflow_db` y `stockflow_test` en MySQL.
+1. Disponer de la base de datos `stockflow_db` en MySQL.
 2. Configurar las variables de entorno `DB_PASSWORD` y `APP_ADMIN_PASSWORD`.
 3. Ejecutar la aplicación:
 
@@ -48,16 +47,18 @@ Documentación técnica:
 
 ## Pruebas
 
-Ejecutar las pruebas automatizadas:
+Las pruebas unitarias y de integración de los módulos se conservan en `src/test`. Las integraciones utilizan una base independiente llamada `stockflow_test`, configurada con `create-drop`; esa base debe prepararse antes de ejecutar la suite. No utilizar la base principal con ese perfil.
+
+Con la base de pruebas preparada:
 
 ```powershell
 .\mvnw.cmd test
 ```
 
-Última ejecución verificada: 26 de octubre de 2026.
-
-**Resultado:** 109 pruebas aprobadas, sin fallos ni errores.
-
 ## Informe académico
 
-[Informe del proyecto StockFlow](entregables/StockFlow_Informe.docx)
+[Informe final del proyecto](docs/entregables/StockFlow_Informe_Final.docx).
+
+[Informe anterior del avance 3](docs/entregables/StockFlow_Informe_Avance_3.docx).
+
+[Evidencias de pruebas, despliegue, monitoreo y respaldos](docs/evidencias/StockFlow_Evidencias_Entrega_Final.docx).

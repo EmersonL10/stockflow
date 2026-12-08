@@ -1,0 +1,37 @@
+{
+  "version": "0.2",
+  "language": "en,es",
+  "words": [
+    "stockflow",
+    "honoriaexpress",
+    "Honoria",
+    "thymeleaf",
+    "springframework",
+    "springsecurity",
+    "webmvc",
+    "ooxml",
+    "devtools",
+    "lombok",
+    "projectlombok",
+    "mysql",
+    "jpa",
+    "surefire",
+    "jupiter",
+    "mockito",
+    "openxmlformats",
+    "officedocument",
+    "spreadsheetml",
+    "creacion",
+    "exportacion",
+    "historico",
+    "observacion",
+    "operacion",
+    "seleccion",
+    "tecnico"
+  ],
+  "ignorePaths": [
+    "target/**",
+    "logs/**",
+    "operacion-local/**"
+  ]
+}

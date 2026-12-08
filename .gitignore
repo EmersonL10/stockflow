@@ -1,6 +1,10 @@
 HELP.md
 target/
 logs/
+operacion-local/
+backups/
+__pycache__/
+*.sql.gz
 .mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/

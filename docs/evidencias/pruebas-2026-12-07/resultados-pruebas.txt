@@ -1,0 +1,71 @@
+StockFlow - Resultados de pruebas conservados el 7 de diciembre de 2026
+
+Este archivo reúne el contenido de los 11 informes de texto de Maven Surefire.
+No representa una nueva ejecución. Se conservan las cifras y tiempos originales.
+Total: 111 casos, 0 fallos, 0 errores y 0 omitidos.
+
+Archivo original: pe.com.honoriaexpress.stockflow.CajaControllerTests.txt
+-------------------------------------------------------------------------------
+Test set: pe.com.honoriaexpress.stockflow.CajaControllerTests
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.668 s -- in pe.com.honoriaexpress.stockflow.CajaControllerTests
+
+Archivo original: pe.com.honoriaexpress.stockflow.CajaIntegrationTests.txt
+-------------------------------------------------------------------------------
+Test set: pe.com.honoriaexpress.stockflow.CajaIntegrationTests
+-------------------------------------------------------------------------------
+Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 6.202 s -- in pe.com.honoriaexpress.stockflow.CajaIntegrationTests
+
+Archivo original: pe.com.honoriaexpress.stockflow.EncomiendasIntegrationTests.txt
+-------------------------------------------------------------------------------
+Test set: pe.com.honoriaexpress.stockflow.EncomiendasIntegrationTests
+-------------------------------------------------------------------------------
+Tests run: 22, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.207 s -- in pe.com.honoriaexpress.stockflow.EncomiendasIntegrationTests
+
+Archivo original: pe.com.honoriaexpress.stockflow.RegistrosActivosIntegrationTests.txt
+-------------------------------------------------------------------------------
+Test set: pe.com.honoriaexpress.stockflow.RegistrosActivosIntegrationTests
+-------------------------------------------------------------------------------
+Tests run: 16, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.499 s -- in pe.com.honoriaexpress.stockflow.RegistrosActivosIntegrationTests
+
+Archivo original: pe.com.honoriaexpress.stockflow.ReporteLimiteTests.txt
+-------------------------------------------------------------------------------
+Test set: pe.com.honoriaexpress.stockflow.ReporteLimiteTests
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.199 s -- in pe.com.honoriaexpress.stockflow.ReporteLimiteTests
+
+Archivo original: pe.com.honoriaexpress.stockflow.ReporteSalidasTests.txt
+-------------------------------------------------------------------------------
+Test set: pe.com.honoriaexpress.stockflow.ReporteSalidasTests
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.405 s -- in pe.com.honoriaexpress.stockflow.ReporteSalidasTests
+
+Archivo original: pe.com.honoriaexpress.stockflow.ReportesIntegrationTests.txt
+-------------------------------------------------------------------------------
+Test set: pe.com.honoriaexpress.stockflow.ReportesIntegrationTests
+-------------------------------------------------------------------------------
+Tests run: 15, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.622 s -- in pe.com.honoriaexpress.stockflow.ReportesIntegrationTests
+
+Archivo original: pe.com.honoriaexpress.stockflow.SalidaControllerTests.txt
+-------------------------------------------------------------------------------
+Test set: pe.com.honoriaexpress.stockflow.SalidaControllerTests
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.219 s -- in pe.com.honoriaexpress.stockflow.SalidaControllerTests
+
+Archivo original: pe.com.honoriaexpress.stockflow.SalidaServiceTests.txt
+-------------------------------------------------------------------------------
+Test set: pe.com.honoriaexpress.stockflow.SalidaServiceTests
+-------------------------------------------------------------------------------
+Tests run: 24, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.244 s -- in pe.com.honoriaexpress.stockflow.SalidaServiceTests
+
+Archivo original: pe.com.honoriaexpress.stockflow.SalidasIntegrationTests.txt
+-------------------------------------------------------------------------------
+Test set: pe.com.honoriaexpress.stockflow.SalidasIntegrationTests
+-------------------------------------------------------------------------------
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.593 s -- in pe.com.honoriaexpress.stockflow.SalidasIntegrationTests
+
+Archivo original: pe.com.honoriaexpress.stockflow.StockflowApplicationTests.txt
+-------------------------------------------------------------------------------
+Test set: pe.com.honoriaexpress.stockflow.StockflowApplicationTests
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.511 s -- in pe.com.honoriaexpress.stockflow.StockflowApplicationTests
